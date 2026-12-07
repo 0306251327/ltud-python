@@ -1,1 +1,0 @@
-print("Lớp: CĐ CNTT 25DĐ")
