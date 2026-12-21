@@ -14,8 +14,7 @@ def la_so_nguyen_to(n):
         elif n % 3 ==0:
             return False
         else:
-            return True
-    
+            return True   
 n = int(input("Nhập số nguyên n: "))
 
 

@@ -16,5 +16,6 @@ try:
         else:
             print("False")
         print(Armstrong)
+        
 except ValueError:
     print("Dữ liệu không hợp lệ!!!!!")
