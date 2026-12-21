@@ -8,11 +8,13 @@ try:
         don_vi = n % 10
         tong = tram + chuc + don_vi
         dao = don_vi*100 + chuc *10 + tram
+        Armstrong = tram ** 3 + chuc ** 3 + don_vi ** 3 ==n
         print(dao)
         print(tong)
         if n == dao:
             print("True")
         else:
             print("False")
+        print(Armstrong)
 except ValueError:
     print("Dữ liệu không hợp lệ!!!!!")
