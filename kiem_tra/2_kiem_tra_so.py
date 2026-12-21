@@ -19,7 +19,6 @@ def la_so_nguyen_to(n):
 n = int(input("Nhập số nguyên n: "))
 
 
-
 if la_so_nguyen_to(n):
     print("True")
 else:
