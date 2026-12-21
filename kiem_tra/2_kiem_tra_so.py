@@ -1,6 +1,6 @@
 import math
 def la_so_chinh_phuong(n):
-    if n == sqrt(pow(n)):
+    if n == math.sqrt(pow(n)):
         return True
     else:
         return False
